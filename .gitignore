@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+Renda.app/
+.DS_Store
+
+# Xcode user settings and build products
+xcuserdata/
+DerivedData/
+*.xcuserstate
