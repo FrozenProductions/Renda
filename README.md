@@ -2,7 +2,7 @@
   <img src="Resources/AppIcon.png" alt="" width="144" height="144">
 </p>
 
-<h1 align="center">Renda 連打</h1>
+<h1 align="center">Renda</h1>
 
 Renda is an autoclicker for macOS 26 or later. Choose a mouse button and a speed, then use a global shortcut to start and stop clicking. Clicks follow the pointer as you move it.
 
