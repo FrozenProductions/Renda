@@ -1,6 +1,12 @@
 name: Release
 
 on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag to release
+        type: string
+        required: true
   push:
     tags: ['v*']
 
@@ -11,7 +17,7 @@ jobs:
   release:
     runs-on: macos-26
     env:
-      RELEASE_TAG: ${{ github.ref_name }}
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
     timeout-minutes: 20
     steps:
       - name: Validate release tag
